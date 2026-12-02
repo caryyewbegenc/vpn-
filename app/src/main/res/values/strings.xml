@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Begenc VPN</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Connect</string>
+    <string name="nav_subscriptions">Keys &amp; Subs</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Status -->
+    <string name="status_connected">Protected</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_disconnecting">Disconnecting…</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_error">Connection Error</string>
+
+    <!-- Home -->
+    <string name="tap_to_connect">Tap to connect</string>
+    <string name="tap_to_disconnect">Tap to disconnect</string>
+    <string name="selected_server">Active Server</string>
+    <string name="no_server_selected">No server selected</string>
+    <string name="no_server_hint">Add a Happ key or subscription link to start</string>
+    <string name="download_label">Download</string>
+    <string name="upload_label">Upload</string>
+    <string name="total_label">Total</string>
+    <string name="paste_from_clipboard">Paste Happ Code / Subscription</string>
+    <string name="clipboard_empty">Clipboard is empty</string>
+    <string name="go_core_active">Go Core Active</string>
+    <string name="go_core_standby">Standby Engine</string>
+
+    <!-- Subscriptions & Happ Codes -->
+    <string name="add_happ_key">Add Happ / Key</string>
+    <string name="add_subscription">Add Subscription</string>
+    <string name="ping_all">Ping All</string>
+    <string name="refresh_all">Refresh</string>
+    <string name="subscriptions_section">Subscriptions</string>
+    <string name="happ_keys_section">Happ Codes &amp; Proxy Keys</string>
+    <string name="empty_subs_title">No keys or subscriptions yet</string>
+    <string name="empty_subs_desc">Paste a happ:// code, vless://, vmess://, trojan://, ss:// key or an https:// subscription URL.</string>
+    <string name="nodes_count">%1$d servers</string>
+    <string name="expires_on">Exp: %1$s</string>
+    <string name="updated_at">Updated %1$s</string>
+    <string name="traffic_used">%1$s / %2$s</string>
+    <string name="unlimited_traffic">%1$s used</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_add_key_title">Add Happ Code or Key</string>
+    <string name="dialog_add_key_hint">Paste happ://, vless://, vmess://, trojan://, ss://, or hy2:// (one per line)</string>
+    <string name="dialog_add_sub_title">Add Subscription</string>
+    <string name="dialog_sub_name_hint">Custom name (optional)</string>
+    <string name="dialog_sub_url_hint">Subscription URL (https://… or happ://add/…)</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_import">Import</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_disconnect">Disconnect</string>
+
+    <!-- Settings -->
+    <string name="settings_language_title">Interface Language</string>
+    <string name="settings_language_desc">Switch between English and Russian</string>
+    <string name="lang_english">English</string>
+    <string name="lang_russian">Русский</string>
+    <string name="settings_background_title">Background &amp; Reliability</string>
+    <string name="settings_battery_title">Battery Optimization</string>
+    <string name="settings_battery_unrestricted">Unrestricted (Recommended for background VPN)</string>
+    <string name="settings_battery_optimized">Restricted — tap to allow background run</string>
+    <string name="settings_autoconnect_title">Auto-connect on boot</string>
+    <string name="settings_autoconnect_desc">Restore VPN tunnel automatically after restart</string>
+    <string name="settings_network_title">Routing &amp; Network</string>
+    <string name="settings_dns_title">Primary DNS</string>
+    <string name="settings_bypass_lan">Bypass Local Network (LAN)</string>
+    <string name="settings_bypass_lan_desc">Exclude 192.168.x.x / 10.x.x.x from VPN tunnel</string>
+    <string name="settings_ipv6">Enable IPv6 Routing</string>
+    <string name="settings_insecure_tls">Allow Insecure TLS</string>
+    <string name="settings_core_title">Go Engine &amp; Diagnostics</string>
+    <string name="settings_core_loaded">Native Go vpncore.aar loaded</string>
+    <string name="settings_core_missing">vpncore.aar not built yet (build via gomobile)</string>
+    <string name="settings_view_logs">View Core Logs</string>
+    <string name="logs_title">Go Core Logs</string>
+    <string name="logs_clear">Clear</string>
+    <string name="logs_empty">No logs recorded yet</string>
+
+    <!-- Notifications & Errors -->
+    <string name="notification_channel_name">VPN Tunnel Status</string>
+    <string name="notification_channel_desc">Keeps Begenc VPN running reliably in the background</string>
+    <string name="notification_connecting_title">Connecting to %1$s</string>
+    <string name="notification_connecting_body">Initializing Go tunnel engine…</string>
+    <string name="notification_connected_title">Connected • %1$s</string>
+    <string name="error_no_server">No server configuration provided</string>
+    <string name="error_tun_failed">Could not create Android TUN interface</string>
+    <string name="msg_add_server_first">Add or select a server first</string>
+    <string name="msg_keys_imported">Imported %1$d key(s)</string>
+    <string name="msg_import_failed">Could not parse key</string>
+    <string name="msg_sub_added">Added %1$s (%2$d servers)</string>
+    <string name="msg_sub_updated">Updated %1$s</string>
+    <string name="msg_sub_failed">Failed to fetch subscription</string>
+    <string name="msg_all_subs_updated">All subscriptions updated</string>
+</resources>

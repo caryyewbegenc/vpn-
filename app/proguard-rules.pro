@@ -1,0 +1,5 @@
+-keep class vpncore.** { *; }
+-dontwarn vpncore.**
+-keep class go.** { *; }
+-dontwarn go.**
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod

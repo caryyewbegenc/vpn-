@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Begenc VPN</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Подключение</string>
+    <string name="nav_subscriptions">Ключи и подписки</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- Status -->
+    <string name="status_connected">Защищено</string>
+    <string name="status_connecting">Подключение…</string>
+    <string name="status_disconnecting">Отключение…</string>
+    <string name="status_disconnected">Отключено</string>
+    <string name="status_error">Ошибка подключения</string>
+
+    <!-- Home -->
+    <string name="tap_to_connect">Нажмите для подключения</string>
+    <string name="tap_to_disconnect">Нажмите для отключения</string>
+    <string name="selected_server">Активный сервер</string>
+    <string name="no_server_selected">Сервер не выбран</string>
+    <string name="no_server_hint">Добавьте Happ-код или ссылку подписки</string>
+    <string name="download_label">Загрузка</string>
+    <string name="upload_label">Отдача</string>
+    <string name="total_label">Всего</string>
+    <string name="paste_from_clipboard">Вставить Happ-код / подписку</string>
+    <string name="clipboard_empty">Буфер обмена пуст</string>
+    <string name="go_core_active">Go-ядро активно</string>
+    <string name="go_core_standby">Резервный режим</string>
+
+    <!-- Subscriptions & Happ Codes -->
+    <string name="add_happ_key">+ Happ / Ключ</string>
+    <string name="add_subscription">+ Подписка</string>
+    <string name="ping_all">Пинг</string>
+    <string name="refresh_all">Обновить</string>
+    <string name="subscriptions_section">Подписки</string>
+    <string name="happ_keys_section">Happ-коды и прокси-ключи</string>
+    <string name="empty_subs_title">Пока нет ключей и подписок</string>
+    <string name="empty_subs_desc">Вставьте код happ://, vless://, vmess://, trojan://, ss:// или URL-подписку https://.</string>
+    <string name="nodes_count">Серверов: %1$d</string>
+    <string name="expires_on">До: %1$s</string>
+    <string name="updated_at">Обновлено %1$s</string>
+    <string name="traffic_used">%1$s / %2$s</string>
+    <string name="unlimited_traffic">Использовано %1$s</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_add_key_title">Добавить Happ-код или ключ</string>
+    <string name="dialog_add_key_hint">Вставьте happ://, vless://, vmess://, trojan://, ss:// или hy2:// (по одному на строку)</string>
+    <string name="dialog_add_sub_title">Добавить подписку</string>
+    <string name="dialog_sub_name_hint">Название (необязательно)</string>
+    <string name="dialog_sub_url_hint">URL подписки (https://… или happ://add/…)</string>
+    <string name="action_paste">Вставить</string>
+    <string name="action_import">Добавить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_disconnect">Отключить</string>
+
+    <!-- Settings -->
+    <string name="settings_language_title">Язык интерфейса</string>
+    <string name="settings_language_desc">Переключение между русским и английским</string>
+    <string name="lang_english">English</string>
+    <string name="lang_russian">Русский</string>
+    <string name="settings_background_title">Работа в фоне и надёжность</string>
+    <string name="settings_battery_title">Оптимизация батареи</string>
+    <string name="settings_battery_unrestricted">Без ограничений (рекомендуется для фона)</string>
+    <string name="settings_battery_optimized">Есть ограничения — нажмите для разрешения</string>
+    <string name="settings_autoconnect_title">Автоподключение при запуске</string>
+    <string name="settings_autoconnect_desc">Автоматически поднимать VPN после перезагрузки</string>
+    <string name="settings_network_title">Маршрутизация и сеть</string>
+    <string name="settings_dns_title">Основной DNS</string>
+    <string name="settings_bypass_lan">Обход локальной сети (LAN)</string>
+    <string name="settings_bypass_lan_desc">Исключить адреса 192.168.x.x / 10.x.x.x из туннеля</string>
+    <string name="settings_ipv6">Маршрутизация IPv6</string>
+    <string name="settings_insecure_tls">Разрешить небезопасный TLS</string>
+    <string name="settings_core_title">Go-ядро и диагностика</string>
+    <string name="settings_core_loaded">Нативная библиотека Go vpncore.aar загружена</string>
+    <string name="settings_core_missing">vpncore.aar ещё не собран (соберите через gomobile)</string>
+    <string name="settings_view_logs">Открыть журнал ядра</string>
+    <string name="logs_title">Журнал Go-ядра</string>
+    <string name="logs_clear">Очистить</string>
+    <string name="logs_empty">Записей пока нет</string>
+
+    <!-- Notifications & Errors -->
+    <string name="notification_channel_name">Статус VPN-туннеля</string>
+    <string name="notification_channel_desc">Обеспечивает стабильную работу Begenc VPN в фоне</string>
+    <string name="notification_connecting_title">Подключение к %1$s</string>
+    <string name="notification_connecting_body">Запуск Go-ядра туннеля…</string>
+    <string name="notification_connected_title">Подключено • %1$s</string>
+    <string name="error_no_server">Не выбрана конфигурация сервера</string>
+    <string name="error_tun_failed">Не удалось создать TUN-интерфейс Android</string>
+    <string name="msg_add_server_first">Сначала добавьте или выберите сервер</string>
+    <string name="msg_keys_imported">Импортировано ключей: %1$d</string>
+    <string name="msg_import_failed">Не удалось распознать ключ</string>
+    <string name="msg_sub_added">Подписка «%1$s» добавлена (%2$d серв.)</string>
+    <string name="msg_sub_updated">Подписка «%1$s» обновлена</string>
+    <string name="msg_sub_failed">Не удалось загрузить подписку</string>
+    <string name="msg_all_subs_updated">Все подписки обновлены</string>
+</resources>
